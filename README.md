@@ -37,14 +37,4 @@ The `Products` table stores product information such as:
 
 **SQL · SQLite · Relational Database Fundamentals**
 
-## CV Description
-
-**Product Database Management – SQL**  
-*Database Laboratory | Bachelor's Degree in Computer Engineering*
-
-- Created a database table to organize product information, including names, quantities, prices, countries, and serial numbers.
-- Inserted sample records and queried the database using SQL.
-- Applied filtering and sorting operations to retrieve records based on serial numbers, stock quantities, and price criteria.
-- Practiced fundamental relational database operations in SQLite.
-
-**Technologies:** SQL, SQLite
+**Tools:** SQL, SQLite
