@@ -34,4 +34,4 @@ The `Products` table stores product information such as:
 
 ## Tools
 
-**SQL · SQLite · Relational Database Fundamentals**
+**SQL · SQLite **
