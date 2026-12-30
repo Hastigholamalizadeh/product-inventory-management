@@ -16,13 +16,13 @@ The `Products` table stores product information such as:
 
 ## SQL Features Demonstrated
 
--Creating tables using CREATE TABLE
--Inserting records using INSERT
--Searching records using WHERE and LIKE
--Sorting records using ORDER BY
--Updating records using UPDATE
--Deleting records using DELETE
--Using primary keys and auto-increment
+- Creating tables using CREATE TABLE
+- Inserting records using INSERT
+- Searching records using WHERE and LIKE
+- Sorting records using ORDER BY
+- Updating records using UPDATE
+- Deleting records using DELETE
+- Using primary keys and auto-increment
 
 ## How to Run
 
