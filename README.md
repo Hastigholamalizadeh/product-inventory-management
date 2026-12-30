@@ -14,16 +14,15 @@ The `Products` table stores product information such as:
 - Serial number
 - Active status
 
-## SQL Concepts
+## SQL Features Demonstrated
 
-- Table creation with `CREATE TABLE`
-- Primary key and auto-incrementing identifier
-- Default column values
-- Inserting multiple records with `INSERT`
-- Filtering records with `WHERE` and `LIKE`
-- Sorting results with `ORDER BY`
-- Example data modification with `UPDATE`
-- Example record deletion with `DELETE`
+-Creating tables using CREATE TABLE
+-Inserting records using INSERT
+-Searching records using WHERE and LIKE
+-Sorting records using ORDER BY
+-Updating records using UPDATE
+-Deleting records using DELETE
+-Using primary keys and auto-increment
 
 ## How to Run
 
@@ -33,8 +32,6 @@ The `Products` table stores product information such as:
 
 **Note:** The script begins by dropping and recreating the `Products` table. Use it only in a test database, as existing data in a table with this name will be deleted.
 
-## Technologies
+## Tools
 
 **SQL · SQLite · Relational Database Fundamentals**
-
-**Tools:** SQL, SQLite
