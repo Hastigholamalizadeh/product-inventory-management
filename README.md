@@ -2,7 +2,7 @@
 
 **Academic Project | Database Laboratory | Bachelor's Degree in Computer Engineering**
 
-This project is a practical database laboratory exercise using SQLite. It demonstrates how to create a table, insert sample product records, and retrieve data using basic SQL queries.
+This project was created for a Database Laboratory course during my Bachelor's degree in Computer Engineering. I used SQL to create a product table, insert sample data, and write queries to search and sort product records.
 
 ## Project Description
 
