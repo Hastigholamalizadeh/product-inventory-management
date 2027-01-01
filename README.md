@@ -33,21 +33,21 @@ The Python application allows users to add, view, search, update, and delete pro
 
 **SQL Component**
 
-1.Open product_database.sql in an SQLite-compatible application, such as DB Browser for SQLite.
-2.Execute the SQL script.
-3.Run the included queries to view and manage sample product records.
+1. Open product_database.sql in an SQLite-compatible application, such as DB Browser for SQLite.
+2. Execute the SQL script.
+3. Run the included queries to view and manage sample product records.
+
 
 **Python Application**
 
-1.Make sure Python is installed on your computer.
-2.Open the project folder in VS Code or a terminal.
-3.Run the following command:
+1. Make sure Python is installed on your computer.
+2. Open the project folder in VS Code or a terminal.
+3 .Run the following command:
 python inventory.py
-4.Use the menu to add, view, search, update, or delete product records.
+4. Use the menu to add, view, search, update, or delete product records.
 
-**Note:** The SQL script begins by dropping and recreating the Products table. Use it only in a test database, as existing data in a table with this name will be deleted. The Python application creates its own SQLite database file (inventory.db) if it does not already exist.
-
-**Note:** The script begins by dropping and recreating the `Products` table. Use it only in a test database, as existing data in a table with this name will be deleted.
+**Note:** The SQL script begins by dropping and recreating the Products table. Use it only in a test database, as existing data in a table with this name will be deleted.
+The Python application creates its own SQLite database file (inventory.db) if it does not already exist.
 
 ## Tools
 
