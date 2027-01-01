@@ -42,7 +42,9 @@ The Python application allows users to add, view, search, update, and delete pro
 
 1. Make sure Python is installed on your computer.
 2. Open the project folder in VS Code or a terminal.
-3 .Run the following command:
+3. Run the following command:
+
+```bash
 python inventory.py
 4. Use the menu to add, view, search, update, or delete product records.
 
