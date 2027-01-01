@@ -46,6 +46,8 @@ The Python application allows users to add, view, search, update, and delete pro
 
 ```bash
 python inventory.py
+```
+
 4. Use the menu to add, view, search, update, or delete product records.
 
 **Note:** The SQL script begins by dropping and recreating the Products table. Use it only in a test database, as existing data in a table with this name will be deleted.
