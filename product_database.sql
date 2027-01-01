@@ -6,7 +6,7 @@
 -- Recreate the table for this demonstration.
 
 -- Create the Products table.
-CREATE TABLE Products (
+CREATE TABLE IF NOT EXISTS Products (
     proId INTEGER PRIMARY KEY AUTOINCREMENT,
     proName TEXT NOT NULL,
     proCount INTEGER NOT NULL CHECK (proCount >= 0),
