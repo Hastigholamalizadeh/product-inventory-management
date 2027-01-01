@@ -3,7 +3,6 @@
 -- Academic Project | Database Laboratory
 -- SQL dialect: SQLite
 
--- Recreate the table for this demonstration.
 
 -- Create the Products table.
 CREATE TABLE IF NOT EXISTS Products (
