@@ -4,7 +4,6 @@
 -- SQL dialect: SQLite
 
 -- Recreate the table for this demonstration.
-DROP TABLE IF EXISTS Products;
 
 -- Create the Products table.
 CREATE TABLE Products (
@@ -18,7 +17,7 @@ CREATE TABLE Products (
 );
 
 -- Insert sample product records.
-INSERT INTO Products (proName, proCount, proPrice, proCountry, proSerial, isActive)
+INSERT OR IGNORE INTO Products (proName, proCount, proPrice, proCountry, proSerial, isActive)
 VALUES
     ('Laptop-Lenovo', 100, 1000, 'Iran', 'Ir-850', 1),
     ('Mouse-Faraso', 20, 10, 'Iran', 'Ir-3856', 1),
