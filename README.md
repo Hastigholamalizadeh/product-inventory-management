@@ -36,9 +36,8 @@ The Python application allows users to add, view, search, update, and delete pro
 1. Open product_database.sql in an SQLite-compatible application, such as DB Browser for SQLite.
 2. Execute the SQL script.
 3. Run the included queries to view and manage sample product records.
- 
 
-
+ ---
 **Python Application**
 
 1. Make sure Python is installed on your computer.
