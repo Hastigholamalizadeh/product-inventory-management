@@ -10,11 +10,11 @@ DROP TABLE IF EXISTS Products;
 CREATE TABLE Products (
     proId INTEGER PRIMARY KEY AUTOINCREMENT,
     proName TEXT NOT NULL,
-    proCount INTEGER,
-    proPrice REAL,
-    proCountry TEXT,
-    proSerial TEXT UNIQUE,
-    isActive INTEGER DEFAULT 1
+    proCount INTEGER NOT NULL CHECK (proCount >= 0),
+    proPrice REAL NOT NULL CHECK (proPrice >= 0),
+    proCountry TEXT NOT NULL,
+    proSerial TEXT NOT NULL UNIQUE,
+    isActive INTEGER NOT NULL DEFAULT 1 CHECK (isActive IN (0, 1))
 );
 
 -- Insert sample product records.
