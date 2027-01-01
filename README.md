@@ -50,8 +50,9 @@ python inventory.py
 
 4. Use the menu to add, view, search, update, or delete product records.
 
-**Note:** The SQL script begins by dropping and recreating the Products table. Use it only in a test database, as existing data in a table with this name will be deleted.
-The Python application creates its own SQLite database file (inventory.db) if it does not already exist.
+**Note:** The SQL script begins by dropping and recreating the `Products` table. Use it only in a test database, as existing data in a table with this name will be deleted.
+
+The Python application creates its own SQLite database file (`inventory.db`) if it does not already exist.
 
 ## Tools
 
