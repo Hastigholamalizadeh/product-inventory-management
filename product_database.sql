@@ -1,18 +1,19 @@
--- Product Database Management
+
+-- Product Inventory Management System
 -- Academic Project | Database Laboratory
 -- SQL dialect: SQLite
 
 -- Recreate the table for this demonstration.
 DROP TABLE IF EXISTS Products;
 
--- Create a table for product inventory information.
+-- Create the Products table.
 CREATE TABLE Products (
     proId INTEGER PRIMARY KEY AUTOINCREMENT,
-    proName TEXT,
+    proName TEXT NOT NULL,
     proCount INTEGER,
     proPrice REAL,
     proCountry TEXT,
-    proSerial TEXT,
+    proSerial TEXT UNIQUE,
     isActive INTEGER DEFAULT 1
 );
 
@@ -24,17 +25,17 @@ VALUES
     ('Mobile-Apple', 10, 2000, 'Us', 'Us-653', 1),
     ('Case-Lenovo', 30, 100, 'Iran', 'Ir-79666', 1);
 
--- Query 1: Find products whose serial number contains "Ir".
+-- Search products by serial number
 SELECT *
 FROM Products
 WHERE proSerial LIKE '%Ir%';
 
--- Query 2: Sort products by quantity in descending order.
+-- Show products sorted by quantity
 SELECT *
 FROM Products
 ORDER BY proCount DESC;
 
--- Query 3: Find products priced above 200 and sort by price in descending order.
+-- Find products priced above 200 and sort by price.
 SELECT *
 FROM Products
 WHERE proPrice > 200
